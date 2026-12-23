@@ -26,6 +26,4 @@ I’m looking for open-source projects where I can contribute Python, TypeScript
 
 <a href="https://www.linkedin.com/in/sakshi-golatkar-a1692214b/"><img alt="LinkedIn" src="linkedin.svg" height="28"></a> <a href="https://x.com/Kaonashi_2486"><img alt="X" src="x.svg" height="28"></a>
 
-*I take my coffee without sugar. Cat photos are always welcome.*
-
 ![A black pixel cat walking among daisies](cat.gif)
